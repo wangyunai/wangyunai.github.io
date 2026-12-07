@@ -21,6 +21,9 @@ members:
     highlights:
       - label: Award
         text: ASPNR Erin & Darren Schwartz Research Scientist Travel Grant, 2026
+      - label: Co-first author
+        text: NeuroLS, medRxiv preprint
+        url: https://doi.org/10.64898/2026.12.02.26369278
       - label: First author
         text: NeuroLangSeg, MIDL 2026
         url: https://proceedings.mlr.press/v315/liu26b.html
@@ -30,6 +33,12 @@ members:
     role: Ph.D. Candidate, Emory University
     focus: Placental and fetal MRI
     highlights:
+      - label: First author
+        text: Development-aware fetal brain segmentation, medRxiv preprint
+        url: https://doi.org/10.64898/2026.12.01.26369453
+      - label: Co-first author
+        text: MASTER, arXiv preprint
+        url: https://arxiv.org/abs/2612.02289
       - label: First author
         text: Fetal MRI super-resolution, MIDL 2026
         url: https://proceedings.mlr.press/v315/zhong26a.html
@@ -58,3 +67,6 @@ lab_authors:
   - Wang, Y.
   - Liu, R.
   - Zhong, X.
+  - Yun Wang
+  - Ruiying Liu
+  - Xinliu Zhong
