@@ -1,5 +1,23 @@
 # Methods & software. Each link needs a label and url.
 
+- tag: arXiv preprint · 2026
+  name: MASTER
+  text: An AI agent learns to operate 3D annotation software from expert recordings and adapts those skills to new segmentation targets without retraining.
+  links:
+    - { label: Preprint, url: "https://arxiv.org/abs/2612.02289" }
+
+- tag: medRxiv preprint · 2026
+  name: Development-aware fetal brain segmentation
+  text: Uses gestational age to guide 3D segmentation of the fetal brain and its transient structures across imaging sites, without requiring labeled target scans.
+  links:
+    - { label: Preprint, url: "https://doi.org/10.64898/2026.12.01.26369453" }
+
+- tag: medRxiv preprint · 2026
+  name: NeuroLS
+  text: A multimodal MRI foundation model combines structural and diffusion measurements into linked brain charts from fetal life to age 100.
+  links:
+    - { label: Preprint, url: "https://doi.org/10.64898/2026.12.02.26369278" }
+
 - tag: Platform · 2022
   name: FINNEAS
   text: Privacy-preserving, cloud-based infant MRI analysis that needs no programming.
