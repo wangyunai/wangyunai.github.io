@@ -2,6 +2,40 @@
 # are bolded automatically. "profile: true" also lists it on the PI page.
 
 - year: 2026
+  title: "Development-Aware Unsupervised Domain Adaptation for 3D Whole-Brain Fetal MRI Segmentation with Transient Structures"
+  authors: Xinliu Zhong, Ruiying Liu, Chuan Huang, Amy Robben Mehollin-Ray, Adam Ezra Goldman-Yassen, Jonathan Posner, & Yun Wang
+  venue: medRxiv preprint
+  url: https://doi.org/10.64898/2026.12.01.26369453
+  profile: true
+
+- year: 2026
+  title: "A Multimodal MRI Foundation Model Unifies Lifespan Brain Charts and Maps Clinical Deviations"
+  authors: Ruiying Liu, Yaotian Wang, Dingyi Zhang, Xinliu Zhong, Jialu Liu, Adam E. Goldman-Yassen, Amy R. Mehollin-Ray, Emily S. Nichols, Emma G. Duerden, Fang-Cheng Yeh, Chuan Huang, Jonathan D. Posner, Ying Guo, & Yun Wang
+  venue: medRxiv preprint
+  url: https://doi.org/10.64898/2026.12.02.26369278
+  profile: true
+
+- year: 2026
+  title: "MASTER: Medical Annotation Skills Transferred from Expert Recordings"
+  authors: Xinliu Zhong, Jialu Liu, Ruiying Liu, Yue Yu, Yifei Wang, Nikolay Y. Yordanov, Adam E. Goldman-Yassen, Chuan Huang, & Yun Wang
+  venue: arXiv preprint
+  url: https://arxiv.org/abs/2612.02289
+  profile: true
+
+- year: 2026
+  title: "LUMEN: Longitudinal Unified Multimodal Foundation Learning with Explainable Integration across Imaging, Wearables, and Genomics"
+  authors: Ruiying Liu, Dingyi Zhang, & Yun Wang
+  venue: medRxiv preprint
+  url: https://doi.org/10.64898/2026.11.28.26368093
+  profile: true
+
+- year: 2026
+  title: A Two-Stage Multi-modal MRI Framework for Lifespan Brain Age Prediction
+  authors: Dingyi Zhang, Ruiying Liu, & Yun Wang
+  venue: ICONIP 2026 proceedings (also presented as a MIDL 2026 short paper)
+  url: https://doi.org/10.1007/978-981-92-8233-3_21
+
+- year: 2026
   title: "NeuroLangSeg: Language-Guided Subcortical Segmentation with Pseudo-Supervision and Anatomical–Linguistic Validation"
   authors: Liu, R., Liu, J., Zhang, X., Huang, C., & Wang, Y.
   venue: Medical Imaging with Deep Learning
@@ -16,10 +50,11 @@
   profile: true
 
 - year: 2026
-  title: A Two-Stage Multi-Modal MRI Framework for Lifespan Brain Age Prediction
-  authors: Zhang, D., Liu, R., & Wang, Y.
-  venue: Medical Imaging with Deep Learning
-  url: https://openreview.net/forum?id=YWDQpIgWFK
+  title: "Perinatal hardship and infant neurodevelopment: insights from a global pandemic"
+  authors: Jonathan Posner, Andrew Michael, Pratik Kashyap, Meredith Fay, Ana Carolina Coelho Milani, Ivaldo Silva, Nitamar Abdala, Célia Maria de Araújo, Aline Camargo Ramos, Yun Wang, Mateus Mazzaferro, Andrea Jackowski, & Cristiane S. Duarte
+  venue: Journal of Child Psychology and Psychiatry
+  url: https://doi.org/10.1111/jcpp.70060
+  profile: true
 
 - year: 2025
   title: Contrast-Invariant Self-supervised Segmentation for Quantitative Placental MRI
