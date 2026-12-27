@@ -18,12 +18,6 @@
   links:
     - { label: Preprint, url: "https://doi.org/10.64898/2026.12.02.26369278" }
 
-- tag: Platform · 2022
-  name: FINNEAS
-  text: Privacy-preserving, cloud-based infant MRI analysis that needs no programming.
-  links:
-    - { label: Platform, url: "https://www.finneas.ai/" }
-
 - tag: CVPR 2024
   name: MAPSeg
   text: Unified domain adaptation for heterogeneous 3D medical image segmentation.
